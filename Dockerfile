@@ -1,6 +1,7 @@
 FROM mysql:8.0
-ENV MYSQL_ROOT_PASSWORD=TuPasswordSegura
-ENV MYSQL_DATABASE=midb
-ENV MYSQL_USER=usuario
-ENV MYSQL_PASSWORD=pass123
+
+# Exponemos el puerto de MySQL
 EXPOSE 3306
+
+# Directorio donde MySQL guarda sus datos
+VOLUME ["/var/lib/mysql"]
